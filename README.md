@@ -10,7 +10,7 @@ tools that make study and engineering work easier.
 |---|---|---|
 | [**8051 Calculator**](https://github.com/vannyz1013/8051-calculator-assignment) | 8051 (AT89S52) keypad + LCD calculator: two boards linked over UART, ~8,000 lines of assembly, built on breadboards | 8051 Assembly, MCU 8051 IDE |
 | [**ZincWork**](https://github.com/vannyz1013/ZincWork) | Local-first workspace for analog IC design reasoning: specs, revisions, simulation results, trade-offs and decisions, linked together | TypeScript |
-| [**Pocket**](https://github.com/vannyz1013/pocket) | Student planner for UTAR students: timetable, deadlines and study tools, works offline ([live site](https://vannyz1013.github.io/pocket/)) | JavaScript, PWA |
+| [**ZincPocket**](https://github.com/vannyz1013/pocket) | Student planner for UTAR students: timetable, deadlines and study tools, works offline ([live site](https://vannyz1013.github.io/pocket/)) | JavaScript, PWA |
 | [**ZincUsage**](https://github.com/vannyz1013/zincusage) | Always-on-top Windows widget showing AI plan usage limits and renewal dates | PowerShell |
 | [**Study Capture**](https://github.com/vannyz1013/study-capture-pages) | Quick phone notes that work offline ([live site](https://vannyz1013.github.io/study-capture-pages/)) | HTML, PWA |
 
