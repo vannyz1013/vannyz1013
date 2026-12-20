@@ -23,4 +23,5 @@ The ideas and testing are mine; the code of these projects was written with AI c
 - **IC layout:** Microwind, DSCH, lambda design rules (coursework)
 - **Electronics:** BJT amplifier design and measurement, LTspice (coursework level)
 - **Lab:** oscilloscope, function generator, power supply, multimeter; Arduino, ESP32 and 8051 boards
+- **Programming:** C++ and 8051 assembly (coursework level; wrote the 8051 lab programs by hand)
 - **AI tools:** Claude Code, OpenAI Codex
